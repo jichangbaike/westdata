@@ -5,7 +5,7 @@
 
 > **仓库说明**：本文档仅汇总公开信息与使用指引，不构成任何建议。请在合法合规前提下使用服务，所有信息以官网为准。  
 > 
-> **最后更新**：2026 年 7 月 19 日（套餐及活动详情请实时查阅官网）
+> **最后更新**：2026 年 12 月 04 日（套餐及活动详情请实时查阅官网）
 
 
 > [!WARNING]
@@ -111,6 +111,10 @@
 - **AI 工具**：稳定支持 ChatGPT、Claude、TikTok 等，长会话连续性强。  
 - **流媒体**：原生解锁 Netflix、Disney+、HBO Max 等，支持高清/4K 播放（取决于本地带宽）。
 
+<img src="https://github.com/jichangbaike/westdata/blob/main/images/westdata-test-20261108.jpg" alt="西部数据 WestData测试图">
+
+> 测试时间：2026-11-08，测试网络：联通 1Gbps
+
 ---
 
 ## 常见问题 FAQ
@@ -150,5 +154,5 @@ A：优先查阅官网公告/帮助中心，或通过官方工单系统反馈。
 如发现相关情况，维护者将保留证据并按平台规则处理。
 
 - **Maintained by:** `jichangbaike`  
-- **Last Updated:** `2026-07-19`  
-- **Version:** `v1.5`
+- **Last Updated:** `2026-12-04`  
+- **Version:** `v1.6`
